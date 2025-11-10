@@ -1,0 +1,7 @@
+SVM Model with RBF Kernel on UNSW-NB15
+Training Time: 33274.48 seconds
+Accuracy: 0.8160
+Precision: 0.7509
+Recall: 0.9964
+F1 Score: 0.8564
+ROC AUC: 0.9536

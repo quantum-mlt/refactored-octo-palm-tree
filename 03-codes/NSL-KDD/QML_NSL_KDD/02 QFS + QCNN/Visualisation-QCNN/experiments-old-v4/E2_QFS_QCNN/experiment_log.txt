@@ -1,0 +1,5 @@
+📦 Experiment E2 - Quantum Feature Selection + QCNN
+Top-K Features: 10
+Epochs: 15, Batch Size: 32
+Training Time: 4356.92 seconds
+Simulator: default.qubit (PennyLane)

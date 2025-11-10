@@ -1,0 +1,7 @@
+RNN Model (LSTM) on UNSW-NB15
+Training Time: 19.22 seconds
+Accuracy: 0.9801
+Precision: 0.9750
+Recall: 0.9893
+F1 Score: 0.9821
+ROC AUC: 0.9988

@@ -1,0 +1,3 @@
+Experiment E2 – QSVM-selected Top-K + QCNN w/ dense head
+Top-K: 10, Epochs: 15, Batch: 32
+Training time: 25287.5s, Best acc: 0.7724

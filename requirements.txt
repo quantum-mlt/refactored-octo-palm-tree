@@ -1,0 +1,9 @@
+# requirements.txt
+numpy==1.23.5
+torch==2.0.1
+pennylane==0.33.0
+matplotlib
+seaborn
+pandas
+scikit-learn
+joblib

@@ -1,0 +1,7 @@
+CNN Model
+Training Time: 73.76 seconds
+Accuracy: 0.8202
+Precision: 0.9648
+Recall: 0.7100
+F1 Score: 0.8180
+ROC AUC: 0.9292

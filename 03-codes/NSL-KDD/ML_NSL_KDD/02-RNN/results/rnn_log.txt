@@ -1,0 +1,7 @@
+RNN Model (LSTM)
+Training Time: 12.27 seconds
+Accuracy: 0.7813
+Precision: 0.9264
+Recall: 0.6690
+F1 Score: 0.7769
+ROC AUC: 0.8974

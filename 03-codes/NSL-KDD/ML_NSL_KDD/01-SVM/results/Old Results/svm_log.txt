@@ -1,0 +1,10 @@
+SVM Model with RBF Kernel
+Training Time: 849.11 seconds
+Accuracy: 0.7628
+Precision: 0.9202
+Recall: 0.6387
+F1 Score: 0.7541
+ROC AUC: 0.8726
+Library Versions:
+- Scikit-learn: 2.3.0
+- Joblib: 1.5.1

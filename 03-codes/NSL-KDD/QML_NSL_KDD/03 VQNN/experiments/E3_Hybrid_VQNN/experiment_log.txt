@@ -1,0 +1,8 @@
+📦 Experiment E3 - Hybrid VQNN
+Input Dimension: 122
+Qubits: 4, Layers: 2
+Encoding: angle
+Epochs: 15, Batch Size: 32
+Final Accuracy: 0.7866
+Training Time: 626.06 seconds
+Simulator: default.qubit (PennyLane)
